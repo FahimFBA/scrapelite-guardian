@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.3] - 2026-12-22
+
+### Security
+
+- Ran `npm audit fix`, resolving the critical, high and moderate alerts in transitive dependencies such as `undici` (used by `cheerio`) and `semver`.
+- Added `overrides` to pin patched versions of `css-what` (8.1.0), `parse5` (8.1.1), `parse5-htmlparser2-tree-adapter` (8.0.2), `parse5-parser-stream` (8.1.1) and `minimatch` (11.0.21). `cheerio` 1.2.0 and `nodemon` 3.1.14 are the latest releases and still depend on vulnerable ranges of these packages.
+- `npm audit` now reports 0 vulnerabilities.
+
+### Changed
+
+- Archived the repository. The README now says that the project is no longer maintained.
+
 ## [1.0.2] - 2026-07-23
 
 ### Security
