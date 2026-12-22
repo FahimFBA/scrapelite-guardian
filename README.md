@@ -1,7 +1,7 @@
 # ScrapeLite Guardian
 
-> [!WARNING]
-> **This repository is archived and no longer maintained.**
+> ⚠️ **This repository is archived and no longer maintained.**
+>
 > It is kept read-only for reference. No further updates, bug fixes, dependency upgrades or security patches will be made, and new issues and pull requests are not accepted. The final release is `v1.0.3`, which had no known `npm audit` vulnerabilities when the repository was archived (December 2026). The Guardian's markup can change at any time, so the scraper may stop returning results. Fork the project if you want to keep using or developing it.
 
 ScrapeLite Guardian is a lightweight Node.js scraper for collecting article titles and links from The Guardian's international news page.
